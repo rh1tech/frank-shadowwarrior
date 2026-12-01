@@ -106,7 +106,10 @@ pico_sdk_init()
 
 add_subdirectory(${FRANK_SDK_DIR} frank-sdk)
 
-# version.txt holds "MAJOR MINOR" (release.sh writes it): "1 1" is 1.01
+# version.txt holds "MAJOR MINOR" (release.sh writes it): "1 1" is 1.01. A
+# change to it configures every build directory again: without that, a
+# release built in directories configured before kept the old version
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${CMAKE_CURRENT_LIST_DIR}/version.txt)
 file(READ ${CMAKE_CURRENT_LIST_DIR}/version.txt FRANK_VERSION_RAW)
 string(STRIP "${FRANK_VERSION_RAW}" FRANK_VERSION_RAW)
 string(REGEX REPLACE "[ \t]+" ";" FRANK_VERSION_PARTS "${FRANK_VERSION_RAW}")
