@@ -1,0 +1,24 @@
+build/
+**/build/
+*.uf2
+*.elf
+*.bin
+*.o
+*.a
+.DS_Store
+# the game data: not distributed
+gamedata/
+third_party/jfsw/sw
+third_party/jfsw/build
+third_party/jfsw/src/version-auto.c
+third_party/jfsw/jfbuild/src/version-auto.c
+release/
+shots/
+*.wav
+*.zip
+*.dmo
+__pycache__/
+*.pyc
+.vscode/
+# jfbuild's KenBuild demo data: not part of the game
+third_party/jfsw/jfbuild/kenbuild/data/
