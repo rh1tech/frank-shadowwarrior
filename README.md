@@ -46,16 +46,16 @@ same frames), 90-400 fps in play. The picture stays at 60 Hz either way.
 
 | Board | `FRANK_BOARD` | Video |
 |---|---|---|
-| Murmulator 2.0 / FRANK M2 | `M2` | HDMI, DVI, VGA (HSTX or PIO), composite |
-| Murmulator 1.x + Pico 2 | `M1` | HDMI, DVI, VGA (PIO) |
-| FRANK Next rev A, rev B (the master chip) | `NA`, `NB` | HDMI, DVI |
-| FRANK Z0 | `FZ` | HDMI, DVI |
-| FRANK Nano | `FN` | HDMI, DVI |
-| Waveshare RP2350-PiZero | `Z0` | HDMI, DVI |
-| Olimex PICO-PC + Pico 2 with PSRAM | `PC` | HDMI, DVI, VGA (HSTX or PIO) |
-| UKTailwind Pico Computer 3 | `TW` | HDMI, DVI |
-| Adafruit Fruit Jam | `AF` | HDMI, DVI |
-| Olimex RP2350pc | `OL` | HDMI, DVI |
+| Murmulator 2.0 / FRANK M2 | `M2` | HDMI, VGA (HSTX or PIO), composite |
+| Murmulator 1.x + Pico 2 | `M1` | HDMI, VGA (PIO) |
+| FRANK Next rev A, rev B (the master chip) | `NA`, `NB` | HDMI |
+| FRANK Z0 | `FZ` | HDMI |
+| FRANK Nano | `FN` | HDMI |
+| Waveshare RP2350-PiZero | `Z0` | HDMI |
+| Olimex PICO-PC + Pico 2 with PSRAM | `PC` | HDMI, VGA (HSTX or PIO) |
+| UKTailwind Pico Computer 3 | `TW` | HDMI |
+| Adafruit Fruit Jam | `AF` | HDMI |
+| Olimex RP2350pc | `OL` | HDMI |
 
 The pins, clocks and PSRAM timing are frank-sdk's (`frank-sdk/boards`).
 
@@ -141,7 +141,7 @@ frank-sdk (`git submodule update --init`).
 ./build.sh M2 -DFRANK_VIDEO_OUT=vga [-DFRANK_VGA_BACKEND=pio]   # VGA (M1: pio only)
 ./build.sh M2 -DFRANK_HDMI_BACKEND=murm   # plain DVI for older DVI monitors (no HDMI sound)
 ./build.sh M2 -DFRANK_VIDEO_OUT=composite                       # composite (M2, 504 MHz)
-./build.sh M2 -DSW_OVERCLOCK=OFF  # 378 MHz instead of 504 (252 for PIO HDMI, DVI)
+./build.sh M2 -DSW_OVERCLOCK=OFF  # 378 MHz instead of 504 (252 for PIO HDMI)
 ./build.sh Z0 -DFRANK_HDMI_BACKEND=murm -DSW_MHZ=378   # another clock: 252, 378 or 504
 ./build.sh M2 -DFRANK_CONSOLE=uart  # bench: the console on the probe's UART (build/m2-uart)
 tools/flash.sh [build dir]  # "~BOOT~" on the console, then picotool (no button)
