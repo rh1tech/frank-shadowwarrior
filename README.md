@@ -111,7 +111,9 @@ drawn in the look of the game's own option menus (the title on its bar in
 the big font, the menu font, the spinning yin-yang, the game's slider and
 radio buttons, its menu sounds):
 
-- **Sound**: the output (what the board has: HDMI, the I2S DAC, the codec's
+- **Sound**: the output (the board's DAC by default: the picture is plain
+  DVI, which every monitor shows, until the sound goes to HDMI; Del held at
+  power-on brings DVI back and the sound off HDMI; what the board has: HDMI, the I2S DAC, the codec's
   headphones, speaker or both, PWM, a DAC HAT), it switches at once; the
   board's volume; stereo, swapped or mono; the effects and the music, on or
   off and their volumes; Lo Wang's talking, the ambience, the game's flip
