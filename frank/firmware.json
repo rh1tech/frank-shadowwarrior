@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-shadowwarrior",
+  "name": "frank-shadowwarrior",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "3D Realms"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Shadow Warrior. 3D Realms' 1997 shooter with its music.",
+      "summary": "Shadow Warrior. 3D Realms' 1997 shooter with its music. You need the original game files.",
+      "highlights": [
+        "The Build-engine shooter from your own game data.",
+        "HDMI, VGA or composite TV, on every board frank-sdk drives.",
+        "USB keyboard, mouse or gamepad."
+      ]
+    },
+    "ru": {
+      "excerpt": "Shadow Warrior. Шутер 3D Realms 1997 года с музыкой.",
+      "summary": "Shadow Warrior. Шутер 3D Realms 1997 года с музыкой. Нужны файлы оригинальной игры.",
+      "highlights": [
+        "Шутер на движке Build с вашими данными игры.",
+        "HDMI, VGA или композитный выход на любой плате frank-sdk.",
+        "USB-клавиатура, мышь или геймпад."
+      ]
+    },
+    "uk": {
+      "excerpt": "Shadow Warrior. Шутер 3D Realms 1997 року з музикою.",
+      "summary": "Shadow Warrior. Шутер 3D Realms 1997 року з музикою. Потрібні файли оригінальної гри.",
+      "highlights": [
+        "Шутер на рушії Build з вашими даними гри.",
+        "HDMI, VGA або композитний вихід на будь-якій платі frank-sdk.",
+        "USB-клавіатура, миша чи геймпад."
+      ]
+    },
+    "be": {
+      "excerpt": "Shadow Warrior. Шутар 3D Realms 1997 года з музыкай.",
+      "summary": "Shadow Warrior. Шутар 3D Realms 1997 года з музыкай. Патрэбны файлы арыгінальнай гульні.",
+      "highlights": [
+        "Шутар на рухавіку Build з вашымі данымі гульні.",
+        "HDMI, VGA або кампазітны выхад на любой плаце frank-sdk.",
+        "USB-клавіятура, мыш ці геймпад."
+      ]
+    },
+    "de": {
+      "excerpt": "Shadow Warrior. Der Shooter von 3D Realms aus dem Jahr 1997, mit Musik.",
+      "summary": "Shadow Warrior. Der Shooter von 3D Realms aus dem Jahr 1997, mit Musik. Du brauchst die originalen Spieldateien.",
+      "highlights": [
+        "Der Build-Engine-Shooter aus Ihren eigenen Spieldaten.",
+        "HDMI, VGA oder Composite-TV auf jeder Platine, die frank-sdk unterstützt.",
+        "USB-Tastatur, -Maus oder -Gamepad."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png"
+  ],
+  "entries": [
+    {
+      "id": "shadowwarrior",
+      "title": "Shadow Warrior",
+      "description": "The 1997 Build engine shooter. Needs SW.GRP in /sw.",
+      "controls": "USB or PS/2 keyboard and mouse. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "`frank-shadowwarrior/screenshots/menu.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
+      }
+    }
+  ]
+}
