@@ -17,8 +17,8 @@
       "excerpt": "Shadow Warrior. 3D Realms' 1997 shooter with its music.",
       "summary": "Shadow Warrior. 3D Realms' 1997 shooter with its music. You need the original game files.",
       "highlights": [
-        "The Build-engine shooter from your own game data.",
-        "HDMI, VGA or composite TV, on every board frank-sdk drives.",
+        "Original music and sound effects.",
+        "HDMI, VGA or a TV, depending on the board.",
         "USB keyboard, mouse or gamepad."
       ]
     },
@@ -26,36 +26,36 @@
       "excerpt": "Shadow Warrior. Шутер 3D Realms 1997 года с музыкой.",
       "summary": "Shadow Warrior. Шутер 3D Realms 1997 года с музыкой. Нужны файлы оригинальной игры.",
       "highlights": [
-        "Шутер на движке Build с вашими данными игры.",
-        "HDMI, VGA или композитный выход на любой плате frank-sdk.",
-        "USB-клавиатура, мышь или геймпад."
+        "Оригинальная музыка и звуки.",
+        "HDMI, VGA или телевизор — смотря какая плата.",
+        "Клавиатура, мышь или геймпад USB."
       ]
     },
     "uk": {
       "excerpt": "Shadow Warrior. Шутер 3D Realms 1997 року з музикою.",
       "summary": "Shadow Warrior. Шутер 3D Realms 1997 року з музикою. Потрібні файли оригінальної гри.",
       "highlights": [
-        "Шутер на рушії Build з вашими даними гри.",
-        "HDMI, VGA або композитний вихід на будь-якій платі frank-sdk.",
-        "USB-клавіатура, миша чи геймпад."
+        "Оригінальна музика і звуки.",
+        "HDMI, VGA або телевізор — залежно від плати.",
+        "Клавіатура, миша або геймпад USB."
       ]
     },
     "be": {
       "excerpt": "Shadow Warrior. Шутар 3D Realms 1997 года з музыкай.",
       "summary": "Shadow Warrior. Шутар 3D Realms 1997 года з музыкай. Патрэбны файлы арыгінальнай гульні.",
       "highlights": [
-        "Шутар на рухавіку Build з вашымі данымі гульні.",
-        "HDMI, VGA або кампазітны выхад на любой плаце frank-sdk.",
-        "USB-клавіятура, мыш ці геймпад."
+        "Арыгінальная музыка і гукі.",
+        "HDMI, VGA або тэлевізар — у залежнасці ад платы.",
+        "Клавіятура, мыш або геймпад USB."
       ]
     },
     "de": {
       "excerpt": "Shadow Warrior. Der Shooter von 3D Realms aus dem Jahr 1997, mit Musik.",
       "summary": "Shadow Warrior. Der Shooter von 3D Realms aus dem Jahr 1997, mit Musik. Du brauchst die originalen Spieldateien.",
       "highlights": [
-        "Der Build-Engine-Shooter aus Ihren eigenen Spieldaten.",
-        "HDMI, VGA oder Composite-TV auf jeder Platine, die frank-sdk unterstützt.",
-        "USB-Tastatur, -Maus oder -Gamepad."
+        "Musik und Geräusche des Originals.",
+        "HDMI, VGA oder Fernseher, je nach Platine.",
+        "Tastatur, Maus oder Gamepad über USB."
       ]
     }
   },
