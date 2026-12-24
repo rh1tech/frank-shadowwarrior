@@ -1,3 +1,12 @@
+<a href="https://github.com/rh1tech/frank-build"><img src=".github/replaced-by-frank-build.svg" alt="This repository is archived. frank-shadowwarrior has been replaced by frank-build." width="100%"></a>
+
+> [!IMPORTANT]
+> **Shadow Warrior now lives in [frank-build](https://github.com/rh1tech/frank-build).** One firmware runs Duke Nukem 3D, NAM, Shadow Warrior, Blood and Redneck Rampage, and all new work happens there.
+>
+> **[Download frank-build](https://github.com/rh1tech/frank-build/releases/latest)**
+>
+> An SD card made for this firmware works in frank-build as it is. For the Waveshare RP2350-PiZero, frank-build has no ready image yet: the last release here still works on it, or build frank-build with `./build.sh Z0`.
+
 # frank-shadowwarrior
 
 Shadow Warrior, 3D Realms' 1997 shooter, running on a single RP2350 with
